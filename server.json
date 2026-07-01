@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kulybaba/weather",
+  "description": "An MCP server for weather information.",
+  "repository": {
+    "url": "https://github.com/kulybaba/mcp-weather-server",
+    "source": "github"
+  },
+  "version": "0.0.2",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kulybaba.weather.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@kulybaba/mcp-weather-server",
+      "version": "0.0.2",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
