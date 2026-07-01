@@ -1,7 +1,7 @@
 {
   "name": "@kulybaba/mcp-weather-server",
-  "version": "0.0.2",
-  "mcpName": "io.github.kulybaba/weather",
+  "version": "0.0.3",
+  "mcpName": "io.github.kulybaba/weather-mcp",
   "main": "index.js",
   "type": "module",
   "bin": {
